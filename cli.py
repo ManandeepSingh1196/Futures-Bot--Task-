@@ -34,7 +34,7 @@ def load_client() -> BinanceTestnetClient:
 def place_order(
     symbol: str = typer.Option(..., prompt="Enter symbol (e.g., BTCUSDT)", help="Trading pair symbol"),
     side: str = typer.Option(..., prompt="Enter side (BUY/SELL)", help="Order side"),
-    order_type: str = typer.Option(..., prompt="Enter order type (MARKET/LIMIT)", help="Order type"),
+    order_type: str = typer.Option(..., "--type", "-t", prompt="Enter order type (MARKET/LIMIT)", help="Order type"),
     quantity: float = typer.Option(..., prompt="Enter quantity", help="Order quantity"),
     price: Optional[float] = typer.Option(None, help="Order price (required for LIMIT)")
 ):
